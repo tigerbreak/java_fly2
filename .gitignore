@@ -1,0 +1,36 @@
+# 忽略所有 exe 文件
+*.exe
+
+# 忽略所有 CHM 帮助文档
+*.CHM
+
+# 忽略特定的 JDK 安装文件
+jdk-*.exe
+
+# 忽略 IDE 安装文件
+ideaIU-*.exe
+
+# 忽略大型二进制文件
+*.bin
+*.msi
+*.dmg
+*.pkg
+
+# 忽略压缩文件
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# 忽略IDE配置
+.idea/
+*.iml
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+*.mp4
+*.wmv
+*.dll
+*.jar
